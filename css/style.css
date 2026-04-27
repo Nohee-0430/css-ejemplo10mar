@@ -1,0 +1,46 @@
+#fondo{
+    background-color: mediumpurple;
+    color:black;
+}
+/*Selector tipo clase en css se inicia con punto*/
+.fondo{
+    background-color: mediumaquamarine;
+    color:darkcyan;
+}
+/*selector tipo etiqueta*/
+p{
+    background-color: darkmagenta;
+    color: white;
+}
+body{
+    background-color: lavenderblush;
+    color:blueviolet;
+}
+header{
+    background-color: #d4a4b4;
+    border: 5px #ff69b4 solid;
+    text-align: center;
+
+}
+nav{
+    background-color:#CCE6B5;
+    border: 8px #256118 solid;
+} 
+h1{
+    text-align: center;
+}
+table,tr,td{
+    border: 1px blue solid; 
+    border-collapse: collapse;
+}
+table{
+    width: 100%;
+}
+td{
+    width: 33.33%;
+}
+/*los td que están dentro de la clase cuatro-columnas*/
+.cuatro-columnas td{
+    width: 25%;
+    border: #ff69b4 2px solid;
+}
